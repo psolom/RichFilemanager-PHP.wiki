@@ -1,5 +1,3 @@
-# Welcome to the RichFilemanager-PHP wiki!
-
 * [[Configuration]]
 * [[Security]]
 * [[User storage folder]]

@@ -76,6 +76,3 @@ NOTE: This is not the only permissions check that must pass. The write operation
 * Filesystem permissions (if any), e.g. POSIX `rwx` permissions on Linux
 * The `$filepath` must be allowed according to the `patterns` and `extensions` configuration options
 * `read_only` configuration option must be set to _false_, otherwise all writes are disabled
-
-
-## User storage folder access
