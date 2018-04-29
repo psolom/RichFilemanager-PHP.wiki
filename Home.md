@@ -6,3 +6,4 @@
 ## Integrations
 
 * [[Laravel framework]]
+* [[CodeIgniter framework]]
