@@ -6,4 +6,5 @@
 ## Integrations
 
 * [[Laravel framework]]
+* [Symfony framework](https://github.com/helios-ag/FMRFMBundle)
 * [[CodeIgniter framework]]
